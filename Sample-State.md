@@ -1,7 +1,9 @@
+```
 {
     entities: {
         users: {
             1: {
+              
                 id: 1,
                 first_name: "Sophie",
                 last_name: "Roberts",
@@ -92,3 +94,4 @@
         }
     }
 }
+```
