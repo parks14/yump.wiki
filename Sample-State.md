@@ -8,28 +8,26 @@
                 first_name: "Sophie",
                 last_name: "Roberts",
                 email: "sophier@mail.com",
-                business_id: 1
             },
             2: {
                 id: 2,
                 first_name: "Dan",
                 last_name: "Bee",
                 email: "danb@mail.com",
-                review_id: [1, 3]
+                review_ids: [1, 3]
             },
             3: {
                 id: 3,
                 first_name: "David",
                 last_name: "Hope",
                 email: "davidh@mail.com",
-                review_id: 2
+                review_ids: [2]
             },
             4: {
                 id: 4,
                 first_name: "Lena",
                 last_name: "Smith",
                 email: "lenas@mail.com",
-                business_id: 2
             }
         },
         businesses: {
@@ -44,7 +42,7 @@
                 zip_code: 10001,
                 phone_number: 1234567890,
                 website: "www.food.com",
-                review_id: 1
+                review_ids: [1]
             },
             2: {
                 id: 2,
@@ -57,7 +55,7 @@
                 zip_code: 10001,
                 phone_number: 9876543210,
                 website: "www.sushit.com",
-                review_id: 2
+                review_ids: [2]
             }
         },
         reviews: {
