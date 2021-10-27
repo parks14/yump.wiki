@@ -20,7 +20,6 @@
 |   column name  | data type |             details            |
 |:---------------|:----------|:-------------------------------|
 | `id`           | integer   | not null, primary key          |
-| `owner_id`     | integer   | not null, indexed, foreign key |
 | `name`         | string    | not null, indexed              |
 | `category`     | string    | not null                       |
 | `address`      | string    | not null, indexed?, unique     |
@@ -33,11 +32,7 @@
 | `long`         | integer   | not null, indexed?    |
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
-
-Note to PM: I am not too sure if the lat and long values have to be indexed, or if i should index the address or zip code.
-* index on `owner_id`
 * index on `name`
-* `owner_id` references `users`
 
 ## `reviews`
 |  column name  | data type |             details            |
