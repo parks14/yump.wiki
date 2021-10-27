@@ -34,7 +34,5 @@ The following routes will be defines in the `App` Component, and will render the
       * `ReviewsIndexItem`
 * `/businesses/:business_id/reviews/new`
   * `ReviewForm`
-* `/reviews/:reviewId`
-  * `ShowReviewForm`
 * `/reviews/:reviewId/edit`
   * `EditReviewForm`
