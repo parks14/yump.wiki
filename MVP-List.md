@@ -14,8 +14,6 @@ Yump, a Yelp clone, is a social networking site that allows users to post review
 * Users will be able to search businesses without having to log in.
 
 ### 3. Business page (2 Days)
-* Users will be able to create, edit, and delete business page.
-* Logged out users will not be able to create, edit, or delete a business page.
 * Business page will include business location, category, related website, and hours of operation.
 * Users can view reviews and ratings that pertain to the business.
 
@@ -23,12 +21,12 @@ Yump, a Yelp clone, is a social networking site that allows users to post review
 * Logged in users are allowed to write, update, and delete reviews and ratings.
 * All users can see reviews and ratings.
 
-### 5. Map - Google Map API (1 Day)
+### 5. Map - Google Map API (2 Day)
 * Users can utilize map to view location of businesses whether they are logged in or not.
 * Business page includes map to show its location.
 * Map is shown and utilized when searching for a specific area(city or zip code).
 
-### 6. Search / filters (2 Days)
+### 6. Search / filters (1 Days)
 * Users can search a business by specifying name of business or category. 
 * Users can search by location (city or zip code).
 * Search results include a list of businesses and a map with each location.
