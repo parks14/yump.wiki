@@ -21,14 +21,14 @@
 | `id`           | integer   | not null, primary key          |
 | `name`         | string    | not null, indexed              |
 | `category`     | string    | not null                       |
-| `address`      | string    | not null, indexed?, unique     |
+| `address`      | string    | not null, unique     |
 | `city`         | string    | not null              |
 | `state`        | string    | not null              |
-| `zip_code`     | integer   | not null, indexed?    |
+| `zip_code`     | integer   | not null    |
 | `phone_number` | integer   | not null              |
 | `website`      | string    |                       |
-| `lat`          | integer   | not null, indexed?    |
-| `long`         | integer   | not null, indexed?    |
+| `lat`          | integer   | not null   |
+| `long`         | integer   | not null    |
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
 * index on `name`
