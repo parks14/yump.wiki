@@ -19,16 +19,16 @@
 |   column name  | data type |             details            |
 |:---------------|:----------|:-------------------------------|
 | `id`           | integer   | not null, primary key          |
-| `name`         | string    | not null, indexed              |
+| `name`         | string    | not null, indexed, unique              |
 | `category`     | string    | not null                       |
 | `address`      | string    | not null, unique     |
 | `city`         | string    | not null              |
 | `state`        | string    | not null              |
-| `zip_code`     | integer   | not null    |
-| `phone_number` | integer   | not null              |
+| `zip_code`     | string    | not null    |
+| `phone_number` | string    | not null              |
 | `website`      | string    |                       |
-| `lat`          | integer   | not null   |
-| `long`         | integer   | not null    |
+| `lat`          | decimal   | not null   |
+| `long`         | decimal   | not null    |
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
 * index on `name`
