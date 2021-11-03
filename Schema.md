@@ -29,6 +29,7 @@
 | `website`      | string    |                       |
 | `lat`          | decimal   | not null   |
 | `long`         | decimal   | not null    |
+| `picture_url`  | string    |    |
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
 * index on `name`
